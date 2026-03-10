@@ -1,0 +1,6 @@
+archetype,n_shows,pct_shows,f_platform_maturity,f_publishing_consistency,f_audience_engagement,f_creator_effort,f_creator_activity,f_monetization_readiness,avg_monetization_score,avg_total_episodes,pct_explicit,pct_high_volume,pct_low_effort_desc,pct_has_trailer,pct_episode_data_real,top_2_categories,dominant_tier,secondary_tier
+Established Partners,254,33.5,0.734,0.958,0.828,0.616,0.903,0.917,88.9,930,40.2,2.8,0.0,5.9,99.6,"news, health",Partner-Ready,Near-Eligible
+Plateau Creators,123,16.2,0.62,0.921,0.471,0.555,0.845,0.742,73.0,399,68.3,0.8,1.6,8.1,99.2,"arts, comedy",Near-Eligible,Approaching
+Rising Stars,113,14.9,0.606,0.9,0.748,0.611,0.482,0.514,52.3,343,38.1,0.0,0.0,5.3,56.6,"health, business",Approaching,Building
+Creative Strugglers,144,19.0,0.465,0.941,0.79,0.42,0.856,0.781,76.6,232,34.0,0.0,10.4,3.5,100.0,"technology, sports",Near-Eligible,Approaching
+Dormant Potentials,124,16.4,0.41,0.806,0.597,0.483,0.438,0.171,21.0,84,32.3,0.0,7.3,5.6,90.3,"society, education",Pre-Monetization,Building

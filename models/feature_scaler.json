@@ -1,0 +1,34 @@
+{
+  "_note": "Raw component ranges captured during feature engineering. Use these to normalise a new show's signals before scoring.",
+  "log_total_episodes": {
+    "min": 1.94591,
+    "max": 9.286282
+  },
+  "log1p_description_length": {
+    "min": 2.564949,
+    "max": 8.834337
+  },
+  "log1p_cadence_consistency": {
+    "min": 0.0,
+    "max": 8.725355,
+    "null_fill": 6.0
+  },
+  "log1p_days_since_last": {
+    "min": 0.0,
+    "max": 8.463792,
+    "null_fill": 30.0
+  },
+  "publishing_cadence_days": {
+    "min": 0.0,
+    "max": 1862.82,
+    "null_fill": 7.0
+  },
+  "est_completion_rate": {
+    "min": 0.18,
+    "max": 0.82
+  },
+  "monetization_readiness_score": {
+    "min": 5.4,
+    "max": 96.5
+  }
+}

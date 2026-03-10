@@ -1,0 +1,2 @@
+# This file ensures the raw/ directory is tracked by git
+# Raw data from Spotify API will be stored here

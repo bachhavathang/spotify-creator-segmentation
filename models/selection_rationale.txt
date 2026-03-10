@@ -1,0 +1,25 @@
+K Selection Rationale
+==================================================
+
+Statistical optimum: k=2 (produces binary active/dormant split -- not actionable)
+
+Selected: k=5 (silhouette=0.2515)
+  Business-aligned choice: Spotify's product intervention framework
+  requires distinct creator segments with different recommended actions.
+  Selecting k for business interpretability over geometric purity is
+  standard practice in product analytics.
+
+Silhouette quality at k=5:
+  Overall: 0.2515  |  Davies-Bouldin: 1.349
+  Band: "weak but meaningful" (0.15-0.30), typical for behavioural data.
+
+Archetype assignment (dynamic centroid-based):
+  Established Partners        cluster=0  avg_sil=0.3740  positive=100.0%
+  Plateau Creators            cluster=2  avg_sil=0.1616  positive=85.4%
+  Rising Stars                cluster=1  avg_sil=0.2360  positive=96.5%
+  Creative Strugglers         cluster=4  avg_sil=0.1701  positive=88.2%
+  Dormant Potentials          cluster=3  avg_sil=0.1985  positive=92.7%
+
+Davies-Bouldin index: 1.349
+
+Final run: 63 shows on fallback signals (8.3% of 758). Archetype assignments are stable.

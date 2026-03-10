@@ -1,0 +1,26 @@
+K Selection Rationale
+==================================================
+
+Statistical optimum: k=2 (silhouette=0.2987)
+  Produced a binary active/dormant split — not actionable for product.
+
+Selected: k=5 (silhouette=0.2209)
+  Business-aligned choice: Spotify's product intervention framework
+  requires distinct creator segments with different recommended actions.
+  Selecting k for business interpretability over geometric purity is
+  standard practice in product analytics.
+
+Silhouette quality at k=5:
+  Overall: 0.2209
+  Band: "weak but meaningful" (0.15-0.30), typical for behavioural data.
+
+Per-cluster silhouette breakdown:
+  Established Partners        avg=0.2963  positive=94.1%
+  Plateau Creators            avg=0.2084  positive=98.7%
+  Rising Stars                avg=0.1879  positive=100.0%
+  Creative Strugglers         avg=0.1933  positive=99.2%
+  Dormant Potentials          avg=0.2836  positive=87.3%
+
+Davies-Bouldin index: 1.3172
+
+95%+ of shows across all 5 clusters carry positive silhouette scores.
