@@ -1,6 +1,6 @@
 #  Creator Monetisation Segmentation Engine
 
-**Unsupervised ML pipeline that segments 758 Spotify podcast creators into five monetisation archetypes to guide Spotify's Partner Program product strategy.**
+***Applied to Spotify's podcast catalogue — 758 shows, 5 archetypes, end-to-end ML pipeline***
 
 ---
 
