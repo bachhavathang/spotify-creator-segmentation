@@ -1,4 +1,4 @@
-#  Creator Monetisation Segmentation Engine
+#  Creator Monetization Segmentation Engine
 
 ***Applied to Spotify's podcast catalogue — 758 shows, 5 archetypes, end-to-end ML pipeline***
 
@@ -26,10 +26,10 @@ Spotify's Partner Program pays creators based on listener engagement — but the
 | Archetype | n | % | Avg Score | Priority |
 |:---|:---:|:---:|:---:|:---|
 | Established Partners | 254 | 33.5% | 89 | Retention |
-| Creative Strugglers | 144 | 19.0% | 77 | Consistency coaching |
+| Creative Strugglers | 144 | 19.0% | 77 | Reach & Effort |
 | Plateau Creators | 123 | 16.2% | 73 | Re-engagement |
-| Dormant Potentials | 124 | 16.4% | 21 | Churn prevention |
-| Rising Stars | 113 | 14.9% | 52 | Acceleration |
+| Dormant Potentials | 124 | 16.4% | 21 | Win-back |
+| Rising Stars | 113 | 14.9% | 52 | Reactivation |
 
 **Clustering quality:** Silhouette = 0.2515, Davies-Bouldin = 1.349 — within the normal band for behavioural data. k=5 selected over the geometric optimum (k=2) because a binary active/dormant split is not actionable for product decisions.
 
